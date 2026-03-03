@@ -1,0 +1,49 @@
+using System;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine ("===========================================");
+        Console.WriteLine ("Nama \t\t\t:Gizza Farah Nadifa");
+        Console.WriteLine ("Fakultas\t\t:Informatika");
+        Console.WriteLine ("NIM \t\t\t:202301110036");
+        Console.WriteLine ("===========================================");
+
+        string status,kategoriUsia = "";
+        int usia;
+        
+        Console.Write("Masukkan usia Anda: ");
+        usia = int.Parse(Console.ReadLine());
+
+        if (usia >= 0 && usia <= 12)
+        {
+            kategoriUsia = "Anak-anak";
+        }
+        else if (usia >= 13 && usia <= 19)
+        {
+            kategoriUsia = "Remaja";
+        }
+        else if (usia >= 20 && usia <= 59)
+        {
+            kategoriUsia = "Dewasa";
+        }
+        else
+        {
+            kategoriUsia = "Lansia";
+        }
+
+        Console.Write("Apakah Anda seorang pelajar (yes/no) : ");
+        status = Console.ReadLine();
+
+        if (status.ToLower() == "yes")
+        {
+            kategoriUsia += " Pelajar";
+        }
+        else
+        {
+            kategoriUsia += " Pekerja";
+        }
+        Console.WriteLine("Kategori Usia Anda: " + kategoriUsia);
+    }
+}
